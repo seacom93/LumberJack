@@ -57,7 +57,7 @@ func (a *App) SetTRNPath(p string)     { a.trnPath = p }
 func (a *App) SetMetadataPath(p string) { a.metadataPath = p }
 
 func (a *App) Run() {
-	wnd := giu.NewMasterWindow("LogUI - SQL Server Transaction Log Viewer", 1400, 900, 0)
+	wnd := giu.NewMasterWindow("LumberJack - SQL Server Transaction Log Viewer", 1400, 900, 0)
 
 	// Auto-load if paths were set
 	if a.trnPath != "" {
